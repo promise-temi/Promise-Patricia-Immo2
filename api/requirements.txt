@@ -1,0 +1,9 @@
+dvc
+pandas
+requests
+pyarrow
+scikit-learn
+mlflow
+shap
+matplotlib
+joblib
